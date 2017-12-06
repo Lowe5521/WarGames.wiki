@@ -1,0 +1,1 @@
+WarGames is an Android application containing a compilation of simple 'war-like' mini-games. The purpose of this application is to learn and sharpen my skills as an Android developer by leveraging Kotlin as the primary platform for WarGames' implementation.
