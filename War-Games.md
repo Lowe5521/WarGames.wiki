@@ -4,7 +4,7 @@ WarGames is an Android application containing a compilation of simple 'war-like'
 ## Number War
 Probably more aptly named "Munitions War." This is basically the 'War' card game that we all know and love.
 - Two Players (Me vs. You)
-- Players' pieces consist of 13 'Munitions' that vary in power. 0 being the least powerful, 13 being the most
+- Players' pieces consist of 13 'Munitions' that vary in power. 0 being the least powerful, 12 being the most
 - The 'Munitions Cache' contains four of each type of 'Munition'
 - The 'Munitions Cache' is randomly distributed equally between both players (26 'Munitions' for each player)
 - 'Number War' is played throughout a series of 'Battles'
